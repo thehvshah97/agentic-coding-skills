@@ -1,5 +1,7 @@
 # Agentic Coding Skills
 
+[![Validate Skills](https://github.com/thehvshah97/agentic-coding-skills/actions/workflows/validate-skills.yml/badge.svg)](https://github.com/thehvshah97/agentic-coding-skills/actions/workflows/validate-skills.yml)
+
 A portable collection of modular `SKILL.md` workflows for AI coding agents. Built around the standard directory-and-frontmatter skill format so the same skills work cleanly across **Antigravity**, **Claude Code**, **OpenAI Codex**, and **Cursor**.
 
 ## Skill Catalog
