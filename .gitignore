@@ -1,0 +1,16 @@
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local secrets
+.env
+.env.*
