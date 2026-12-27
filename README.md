@@ -15,6 +15,7 @@ A portable collection of modular `SKILL.md` workflows for AI coding agents. Buil
 | [`safe-refactoring`](./skills/safe-refactoring/SKILL.md) | Behavior-preserving structural cleanups in small, test-verified steps. | — |
 | [`security-audit`](./skills/security-audit/SKILL.md) | Threat mapping, vulnerability audits, secrets hygiene, and dependency checks. | [`references/checklist.md`](./skills/security-audit/references/checklist.md) |
 | [`git-workflow`](./skills/git-workflow/SKILL.md) | Clean staging, atomic commits, safe conflict resolution, and PR descriptions. | — |
+| [`pr-authoring`](./skills/pr-authoring/SKILL.md) | Scope auditing, self-review, sizing, and high-signal PR titles and descriptions. | [`references/pr-template.md`](./skills/pr-authoring/references/pr-template.md) |
 
 ## Quick Start
 
