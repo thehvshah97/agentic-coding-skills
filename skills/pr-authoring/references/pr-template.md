@@ -11,6 +11,10 @@ What changed and **why**? Link the motivating issue, RFC, or bug report (`Closes
 - High-level bullets grouped by behavior or component (avoid listing every file verbatim).
 - Call out any **breaking changes**, API/schema updates, or new dependencies.
 
+## Why This Approach
+
+*(Include for non-obvious choices.)* Briefly explain the key tradeoff or alternative you rejected so reviewers don't have to guess.
+
 ## How to Review
 
 *(Include for medium/large PRs.)*

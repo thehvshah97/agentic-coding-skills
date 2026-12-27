@@ -31,8 +31,9 @@ Deliver small, well-scoped pull requests with clear context, honest verification
 
 4. **Write the PR title and description**
    - **Title**: Specific, imperative/scoped, ~50–72 characters stating *what* changed (avoid vague titles like `Update code` or `Fixes`).
-   - **Description**: Follow the repository's template if present; otherwise use [pr-template.md](./references/pr-template.md).
+   - **Description**: Follow the repository's template if present; otherwise use [pr-template.md](./references/pr-template.md) (see [example-pr.md](./references/example-pr.md) for a filled-in example).
      - Lead with the **problem and why**, not a file-by-file narration of the diff.
+     - Note **why this approach** when tradeoffs or rejected alternatives matter.
      - Highlight breaking changes, migrations, feature flags, or rollout/rollback notes upfront.
      - Include a concise **How to review** order for non-trivial PRs (e.g., schema → core logic → tests).
      - Attach screenshots/recordings for UI changes and before/after output for behavior or performance changes.
