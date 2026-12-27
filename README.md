@@ -11,9 +11,13 @@ A portable collection of modular `SKILL.md` workflows for AI coding agents. Buil
 | [`code-review`](./skills/code-review/SKILL.md) | High-signal code reviews and PR audits focused on correctness, regressions, security, and tests. | [`references/checklist.md`](./skills/code-review/references/checklist.md) |
 | [`systematic-debugging`](./skills/systematic-debugging/SKILL.md) | Reproduce–isolate–hypothesize–fix–verify debugging loop before editing code. | — |
 | [`test-driven-development`](./skills/test-driven-development/SKILL.md) | Red–Green–Refactor workflow for feature work and regression tests. | — |
+| [`assumption-grilling`](./skills/assumption-grilling/SKILL.md) | Interviews the user before planning or coding to surface hidden assumptions, edge cases, and non-goals. | [`references/question-bank.md`](./skills/assumption-grilling/references/question-bank.md) |
+| [`scope-slicing`](./skills/scope-slicing/SKILL.md) | Breaks large features into small, shippable vertical slices with MVP cut lines and dependencies. | — |
 | [`architecture-planning`](./skills/architecture-planning/SKILL.md) | Minimal technical designs, implementation plans, tradeoffs, and ADRs. | [`references/adr-template.md`](./skills/architecture-planning/references/adr-template.md) |
 | [`safe-refactoring`](./skills/safe-refactoring/SKILL.md) | Behavior-preserving structural cleanups in small, test-verified steps. | — |
 | [`security-audit`](./skills/security-audit/SKILL.md) | Threat mapping, vulnerability audits, secrets hygiene, and dependency checks. | [`references/checklist.md`](./skills/security-audit/references/checklist.md) |
+| [`performance-profiling`](./skills/performance-profiling/SKILL.md) | Measure-first optimization loop: baseline, profile, single change, and re-measure. | — |
+| [`verification-before-done`](./skills/verification-before-done/SKILL.md) | Strict pre-handoff gate requiring fresh test, build, and runtime evidence before claiming completion. | — |
 | [`git-workflow`](./skills/git-workflow/SKILL.md) | Clean staging, atomic commits, safe conflict resolution, and PR descriptions. | — |
 | [`pr-authoring`](./skills/pr-authoring/SKILL.md) | Scope auditing, self-review, sizing, and high-signal PR titles and descriptions. | [`pr-template.md`](./skills/pr-authoring/references/pr-template.md), [`example-pr.md`](./skills/pr-authoring/references/example-pr.md) |
 
