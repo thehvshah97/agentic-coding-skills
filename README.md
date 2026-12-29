@@ -21,6 +21,7 @@ A portable collection of modular `SKILL.md` workflows for AI coding agents. Buil
 | [`git-workflow`](./skills/git-workflow/SKILL.md) | Clean staging, atomic commits, safe conflict resolution, and PR descriptions. | — |
 | [`pr-authoring`](./skills/pr-authoring/SKILL.md) | Scope auditing, self-review, sizing, and high-signal PR titles and descriptions. | [`pr-template.md`](./skills/pr-authoring/references/pr-template.md), [`example-pr.md`](./skills/pr-authoring/references/example-pr.md) |
 | [`jobfit`](./skills/jobfit/SKILL.md) | Zero-hallucination job search triage, ID-based resume tailoring, grounded cover letters/cold emails, and gap reporting (standalone or with the `jobfit` CLI). | [`references/experience-schema.md`](./skills/jobfit/references/experience-schema.md) |
+| [`uml-class-studio`](./skills/uml-class-studio/SKILL.md) | Creates UML class diagrams for the current codebase (as-is) or proposed architectures/code changes (before/after or diff diagrams), with Mermaid, JSON/legacy CSV export, and optional Java/TS skeletons. | [`references/diagram-schema.md`](./skills/uml-class-studio/references/diagram-schema.md) |
 
 ## Quick Start
 
