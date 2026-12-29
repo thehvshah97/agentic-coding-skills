@@ -20,6 +20,7 @@ A portable collection of modular `SKILL.md` workflows for AI coding agents. Buil
 | [`verification-before-done`](./skills/verification-before-done/SKILL.md) | Strict pre-handoff gate requiring fresh test, build, and runtime evidence before claiming completion. | — |
 | [`git-workflow`](./skills/git-workflow/SKILL.md) | Clean staging, atomic commits, safe conflict resolution, and PR descriptions. | — |
 | [`pr-authoring`](./skills/pr-authoring/SKILL.md) | Scope auditing, self-review, sizing, and high-signal PR titles and descriptions. | [`pr-template.md`](./skills/pr-authoring/references/pr-template.md), [`example-pr.md`](./skills/pr-authoring/references/example-pr.md) |
+| [`jobfit`](./skills/jobfit/SKILL.md) | Zero-hallucination job search triage, ID-based resume tailoring, grounded cover letters/cold emails, and gap reporting (standalone or with the `jobfit` CLI). | [`references/experience-schema.md`](./skills/jobfit/references/experience-schema.md) |
 
 ## Quick Start
 
